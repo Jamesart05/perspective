@@ -3,20 +3,108 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --outline: #958ea0;
+  --outline-variant: #494454;
+  --surface: #15121b;
+  --surface-dim: #15121b;
+  --surface-bright: #3b3742;
+  --surface-container-lowest: #0f0d15;
+  --surface-container-low: #1d1a23;
+  --surface-container: #211e27;
+  --surface-container-high: #2c2832;
+  --surface-container-highest: #37333d;
+  --on-surface: #e7e0ed;
+  --on-surface-variant: #cbc3d7;
+  --inverse-surface: #e7e0ed;
+  --inverse-on-surface: #322f39;
+  --outline: #958ea0;
+  --outline-variant: #494454;
+  --surface-tint: #d0bcff;
+  --primary: #d0bcff;
+  --on-primary: #3c0091;
+  --primary-container: #a078ff;
+  --on-primary-container: #340080;
+  --inverse-primary: #6d3bd7;
+  --secondary: #c8c6c5;
+  --on-secondary: #303030;
+  --secondary-container: #474746;
+  --on-secondary-container: #b7b5b4;
+  --tertiary: #ffb869;
+  --on-tertiary: #482900;
+  --tertiary-container: #ca801e;
+  --on-tertiary-container: #3f2300;
+  --error: #ffb4ab;
+  --on-error: #690005;
+  --error-container: #93000a;
+  --on-error-container: #ffdad6;
+  --primary-fixed: #e9ddff;
+  --primary-fixed-dim: #d0bcff;
+  --on-primary-fixed: #23005c;
+  --on-primary-fixed-variant: #5516be;
+  --secondary-fixed: #e5e2e1;
+  --secondary-fixed-dim: #c8c6c5;
+  --on-secondary-fixed: #1b1b1c;
+  --on-secondary-fixed-variant: #474746;
+  --tertiary-fixed: #ffdcbb;
+  --tertiary-fixed-dim: #ffb869;
+  --on-tertiary-fixed: #2c1700;
+  --on-tertiary-fixed-variant: #673d00;
+  --background: #15121b;
+  --on-background: #e7e0ed;
+  --surface-variant: #37333d;
+  --color-brand: #d0bcff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-brand: #d0bcff;
+  --color-background: #15121b;
+  --color-foreground: #171717;
+  --color-outline: #958ea0;
+  --color-outline-variant: #494454;
+  --color-surface: #15121b;
+  --color-surface-dim: #15121b;
+  --color-surface-bright: #3b3742;
+  --color-surface-container-lowest: #0f0d15;
+  --color-surface-container-low: #1d1a23;
+  --color-surface-container: #211e27;
+  --color-surface-container-high: #2c2832;
+  --color-surface-container-highest: #37333d;
+  --color-on-surface: #e7e0ed;
+  --color-on-surface-variant: #cbc3d7;
+  --color-inverse-surface: #e7e0ed;
+  --color-inverse-on-surface: #322f39;
+  --color-surface-tint: #d0bcff;
+  --color-primary: #d0bcff;
+  --color-on-primary: #3c0091;
+  --color-primary-container: #a078ff;
+  --color-on-primary-container: #340080;
+  --color-inverse-primary: #6d3bd7;
+  --color-secondary: #c8c6c5;
+  --color-on-secondary: #303030;
+  --color-secondary-container: #474746;
+  --color-on-secondary-container: #b7b5b4;
+  --color-tertiary: #ffb869;
+  --color-on-tertiary: #482900;
+  --color-tertiary-container: #ca801e;
+  --color-on-tertiary-container: #3f2300;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-primary-fixed: #e9ddff;
+  --color-primary-fixed-dim: #d0bcff;
+  --color-on-primary-fixed: #23005c;
+  --color-on-primary-fixed-variant: #5516be;
+  --color-secondary-fixed: #e5e2e1;
+  --color-secondary-fixed-dim: #c8c6c5;
+  --color-on-secondary-fixed: #1b1b1c;
+  --color-on-secondary-fixed-variant: #474746;
+  --color-tertiary-fixed: #ffdcbb;
+  --color-tertiary-fixed-dim: #ffb869;
+  --color-on-tertiary-fixed: #2c1700;
+  --color-on-tertiary-fixed-variant: #673d00;
+  --color-on-background: #e7e0ed;
+  --color-surface-variant: #37333d;
 }
 
 body {
@@ -24,3 +112,149 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* 
+---
+name: Echo
+colors:
+  surface: '#15121b'
+  surface-dim: '#15121b'
+  surface-bright: '#3b3742'
+  surface-container-lowest: '#0f0d15'
+  surface-container-low: '#1d1a23'
+  surface-container: '#211e27'
+  surface-container-high: '#2c2832'
+  surface-container-highest: '#37333d'
+  on-surface: '#e7e0ed'
+  on-surface-variant: '#cbc3d7'
+  inverse-surface: '#e7e0ed'
+  inverse-on-surface: '#322f39'
+  outline: '#958ea0'
+  outline-variant: '#494454'
+  surface-tint: '#d0bcff'
+  primary: '#d0bcff'
+  on-primary: '#3c0091'
+  primary-container: '#a078ff'
+  on-primary-container: '#340080'
+  inverse-primary: '#6d3bd7'
+  secondary: '#c8c6c5'
+  on-secondary: '#303030'
+  secondary-container: '#474746'
+  on-secondary-container: '#b7b5b4'
+  tertiary: '#ffb869'
+  on-tertiary: '#482900'
+  tertiary-container: '#ca801e'
+  on-tertiary-container: '#3f2300'
+  error: '#ffb4ab'
+  on-error: '#690005'
+  error-container: '#93000a'
+  on-error-container: '#ffdad6'
+  primary-fixed: '#e9ddff'
+  primary-fixed-dim: '#d0bcff'
+  on-primary-fixed: '#23005c'
+  on-primary-fixed-variant: '#5516be'
+  secondary-fixed: '#e5e2e1'
+  secondary-fixed-dim: '#c8c6c5'
+  on-secondary-fixed: '#1b1b1c'
+  on-secondary-fixed-variant: '#474746'
+  tertiary-fixed: '#ffdcbb'
+  tertiary-fixed-dim: '#ffb869'
+  on-tertiary-fixed: '#2c1700'
+  on-tertiary-fixed-variant: '#673d00'
+  background: '#15121b'
+  on-background: '#e7e0ed'
+  surface-variant: '#37333d'
+typography:
+  display:
+    fontFamily: Newsreader
+    fontSize: 72px
+    fontWeight: '600'
+    lineHeight: '1.1'
+    letterSpacing: -0.02em
+  h1:
+    fontFamily: Newsreader
+    fontSize: 48px
+    fontWeight: '600'
+    lineHeight: '1.2'
+  h2:
+    fontFamily: Newsreader
+    fontSize: 32px
+    fontWeight: '500'
+    lineHeight: '1.3'
+  h3:
+    fontFamily: Newsreader
+    fontSize: 24px
+    fontWeight: '500'
+    lineHeight: '1.4'
+  body-lg:
+    fontFamily: Inter
+    fontSize: 18px
+    fontWeight: '400'
+    lineHeight: '1.8'
+  body-md:
+    fontFamily: Inter
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: '1.6'
+  label-caps:
+    fontFamily: Inter
+    fontSize: 12px
+    fontWeight: '600'
+    lineHeight: '1'
+    letterSpacing: 0.1em
+rounded:
+  sm: 0.125rem
+  DEFAULT: 0.25rem
+  md: 0.375rem
+  lg: 0.5rem
+  xl: 0.75rem
+  full: 9999px
+spacing:
+  unit: 8px
+  container-max: 1200px
+  reading-width: 720px
+  gutter: 32px
+  section-padding: 128px
+---
+
+## Brand & Style
+This design system embodies a "Cyber-Noir" aesthetic fused with "Premium Minimalism." It is designed for an intellectual, tech-literate audience that values depth, silence, and high-quality editorial content. The personality is nocturnal, sophisticated, and authoritative. 
+
+The visual direction avoids the clutter of traditional tech blogs by utilizing heavy whitespace and a strictly controlled color palette. It leverages glassmorphism and thin, precise linework to create a sense of digital craftsmanship, moving away from generic frameworks toward a custom, bespoke atmosphere.
+
+## Colors
+The palette is rooted in deep, atmospheric shadows. The base layer is a matte **Deep Charcoal (#121212)**, providing a void-like canvas that eliminates eye strain. Surfaces and containers use **Slate Gray (#1E1E1E)** to create subtle separation without breaking the dark immersion.
+
+The singular high-voltage element is **Electric Violet (#8B5CF6)**. This color is used sparingly for critical interactions, progress indicators, and active states. It should feel like a neon pulse in a dark city—vibrant but controlled. Neutral tones are pulled from the cool end of the gray scale to maintain the noir temperature.
+
+## Typography
+The typographic hierarchy relies on a sharp contrast between the intellectual tradition of **Newsreader** and the digital utility of **Inter**. 
+
+Headlines are set in Newsreader with tight letter spacing to emphasize its high-contrast strokes and editorial weight. Large display type should be used for article titles to command attention. Body copy utilizes Inter with generous line heights (1.6 to 1.8) to ensure maximum readability against the dark background. For metadata and labels, Inter is used in all-caps with increased tracking to evoke a "technical readout" feel typical of the cyber-noir genre.
+
+## Layout & Spacing
+The layout follows a strict 8px grid system but prioritizes "asymmetrical balance" to avoid a rigid corporate feel. Long-form reading content is constrained to a 720px centered column to reduce horizontal eye travel.
+
+Generous vertical padding (section-padding) is used to separate content blocks, allowing the "Echo" of the previous section to fade before the next begins. Grid gutters are wide to maintain a feeling of luxury and breathability. Use layout shifts—such as pulling a featured image or blockquote outside the reading column—to create visual rhythm.
+
+## Elevation & Depth
+Depth is achieved through translucency and layered shadows rather than heavy gradients. 
+
+1.  **Base Level:** #121212.
+2.  **Card Level:** #1E1E1E with a 1px solid border at 8% white opacity.
+3.  **Overlay Level (Glass):** Used for navigation bars and dropdowns. This utilizes a `backdrop-filter: blur(12px)` and a semi-transparent background (`rgba(30, 30, 30, 0.7)`).
+4.  **Accents:** A subtle outer glow (`0px 0px 15px rgba(139, 92, 246, 0.3)`) is applied to primary buttons and active markers to simulate a neon emission.
+
+## Shapes
+This design system uses a "Soft" shape language (0.25rem base radius). The goal is to feel modern and precise without becoming too friendly or "bubbly." 
+
+Cards and large containers should use `rounded-lg` (0.5rem), while buttons and inputs use the standard 4px radius. Thin, 1px borders are the primary method of defining shape; they should always be low-contrast (white at 8-12% opacity) to maintain a minimalist profile.
+
+## Components
+- **Buttons:** Primary buttons are solid Electric Violet with white text. Secondary buttons are "Ghost" style—1px borders with the violet glow appearing only on hover.
+- **Cards:** No shadows. Instead, use the Slate Gray fill and a subtle 1px border. Hover states should slightly increase border brightness rather than scaling the card.
+- **Input Fields:** Darker than the card background, with a focus state that activates an Electric Violet bottom border and a subtle glow.
+- **Reading Progress:** A thin (2px) fixed bar at the top of the viewport in Electric Violet.
+- **Chips/Tags:** Small, Inter-caps text, with a dark slate background and high letter spacing.
+- **Glass Navigation:** A fixed header with a high backdrop-blur and a bottom border to separate it from the content flow.
+- **Blockquotes:** Set in large italic Newsreader, indented, with a vertical 2px Electric Violet line on the left. */
